@@ -11,7 +11,7 @@ The objective of this assignment is to implement multiple classification models,
 - **Target:** Binary classification (Malignant or Benign)
 
 ## c. Github Repository Link
-[Placeholder for GitHub Repository Link]
+https://machine-learning-classification-app-wehkfvbru8prqnayc8tzss.streamlit.app/
 
 ## d. Models Used
 
