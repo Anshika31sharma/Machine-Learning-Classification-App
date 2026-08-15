@@ -1,0 +1,42 @@
+{
+    "Logistic Regression": {
+        "Accuracy": 0.9737,
+        "AUC": 0.9974,
+        "Precision": 0.9722,
+        "Recall": 0.9859,
+        "F1": 0.979,
+        "MCC": 0.9439
+    },
+    "Decision Tree": {
+        "Accuracy": 0.9474,
+        "AUC": 0.944,
+        "Precision": 0.9577,
+        "Recall": 0.9577,
+        "F1": 0.9577,
+        "MCC": 0.888
+    },
+    "kNN": {
+        "Accuracy": 0.9474,
+        "AUC": 0.982,
+        "Precision": 0.9577,
+        "Recall": 0.9577,
+        "F1": 0.9577,
+        "MCC": 0.888
+    },
+    "Naive Bayes": {
+        "Accuracy": 0.9649,
+        "AUC": 0.9974,
+        "Precision": 0.9589,
+        "Recall": 0.9859,
+        "F1": 0.9722,
+        "MCC": 0.9253
+    },
+    "Random Forest (Ensemble)": {
+        "Accuracy": 0.9649,
+        "AUC": 0.9953,
+        "Precision": 0.9589,
+        "Recall": 0.9859,
+        "F1": 0.9722,
+        "MCC": 0.9253
+    }
+}
